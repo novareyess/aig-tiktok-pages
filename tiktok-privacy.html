@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Nova Reyes AI Persona Publishing Tool</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.9rem; margin-bottom: 28px; }
+  h2 { font-size: 1.1rem; margin-top: 30px; }
+  a { color: #0a58ca; }
+  code { background: #f2f2f4; padding: 1px 5px; border-radius: 4px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #ddd; color: #666; font-size: 0.85rem; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #111; color: #eaeaea; } .meta, footer { color: #9a9a9a; }
+    code { background: #222; } a { color: #6ea8fe; } footer { border-color: #333; }
+  }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <div class="meta">Nova Reyes AI Persona Publishing Tool &middot; Last updated 2026-07-05</div>
+
+  <p>This tool is a private, single-operator utility run by an individual developer.
+  It publishes to and reads from <strong>one</strong> TikTok account — the operator’s
+  own disclosed AI persona, “Nova Reyes.” It collects no data from any other person
+  and provides no service to third parties.</p>
+
+  <h2>1. Whose data is involved</h2>
+  <p>Only the operator’s own persona account. The tool never accesses, collects, or
+  processes data belonging to any other TikTok user. There are no end users besides
+  the operator.</p>
+
+  <h2>2. What data the tool accesses</h2>
+  <ul>
+    <li><strong>OAuth tokens</strong> for the persona account (access token and
+      refresh token), used solely to call TikTok’s APIs on that account’s behalf.</li>
+    <li><strong>The account’s own basic profile</strong> (nickname, avatar, open id)
+      to display in the composer and label posts correctly.</li>
+    <li><strong>The account’s own public statistics</strong> (follower, following,
+      like, and video counts) and its <strong>own video list</strong> (including view,
+      like, comment, and share counts) to inform the operator’s content decisions.</li>
+    <li><strong>The videos and captions</strong> the operator chooses to publish.</li>
+  </ul>
+
+  <h2>3. How data is stored and protected</h2>
+  <p>All data stays on the operator’s own machine. OAuth tokens are stored in a
+  local file readable only by the operator’s user account
+  (<code>chmod 600</code>), written atomically, and never transmitted anywhere except
+  to TikTok’s official API endpoints over HTTPS. The composer runs on
+  <code>localhost</code> and keeps the access token server-side; it is never exposed
+  to a browser or any third party.</p>
+
+  <h2>4. What is <em>not</em> done</h2>
+  <ul>
+    <li>No data is sold, shared, or sent to any third party.</li>
+    <li>No analytics, advertising, or tracking services are used.</li>
+    <li>No data is collected from any person other than the operator.</li>
+    <li>No cookies are set beyond what is strictly needed for the localhost tool.</li>
+  </ul>
+
+  <h2>5. Data retention and deletion</h2>
+  <p>Tokens and statistics are retained locally only as long as the operator runs the
+  tool. The operator can revoke the tool’s access at any time from the TikTok
+  account’s connected-apps settings, and can delete the local token file to remove all
+  stored credentials.</p>
+
+  <h2>6. Contact</h2>
+  <p>Questions about this policy can be sent to the operator directly.</p>
+
+  <footer>
+    Contact: <a href="mailto:mariusdbtech@gmail.com">mariusdbtech@gmail.com</a><br>
+    Personal, non-commercial tool. One disclosed AI persona account. No third-party data.
+  </footer>
+</body>
+</html>
